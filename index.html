@@ -26,6 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300..600&family=JetBrains+Mono:wght@400;500&display=swap">
+  
 
   <style>
     /* ---------- Tokens ---------- */
@@ -43,6 +44,26 @@
       --serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
       --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
       --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+          /* ---------- What team members do ---------- */
+    .team-roles { border-top: 1px solid var(--hair-light); }
+    .role {
+      display: grid;
+      gap: 0.75rem;
+      padding: 2rem 0;
+      border-bottom: 1px solid var(--hair-light);
+    }
+    .role h3 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(1.7rem, 2.6vw, 2.2rem);
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+      margin: 0;
+    }
+    .role .body { color: var(--muted-light); }
+    @media (min-width: 760px) {
+      .role { grid-template-columns: 5fr 7fr; gap: 6rem; align-items: baseline; }
+    }
 
       --gutter: clamp(1.25rem, 4vw, 3rem);
       --max: 1200px;
@@ -618,7 +639,34 @@
         </div>
       </div>
     </section>
-
+    <!-- ============ What team members do ============ -->
+    <section class="sec paper" id="team-roles" aria-labelledby="team-roles-title">
+      <div class="wrap">
+        <div class="format-grid">
+          <div>
+            <h2 class="h2 reveal" id="team-roles-title">What team members do</h2>
+          </div>
+          <div class="team-roles">
+            <div class="role">
+              <h3>Editorial &amp; Writing</h3>
+              <p class="body">Choose topics they care about, write short pieces and notes, and fact-check and review them. The Visuals team then turns those drafts into posts, which go out for publication.</p>
+            </div>
+            <div class="role">
+              <h3>Visuals &amp; Design</h3>
+              <p class="body">Create visuals and posts for announcements, seasonal editions, and general updates, in the project's cohesive style.</p>
+            </div>
+            <div class="role">
+              <h3>Jury &amp; Selection</h3>
+              <p class="body">Active contributors with higher impact can join the jury selectively, based on their interest and the volume of submissions received.</p>
+            </div>
+            <div class="role">
+              <h3>Ideas &amp; Community</h3>
+              <p class="body">Pitch new angles and seasonal topics, help share releases across communities, and spot themes worth exploring next.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
     <!-- ============ Join the Team ============ -->
     <section class="sec ink dark" id="join" aria-labelledby="join-title">
       <div class="wrap join-grid">
