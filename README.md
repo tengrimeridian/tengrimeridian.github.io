@@ -1,26 +1,40 @@
-# Tengri Meridian
-**Where Youth Art Meets Cultural Diplomacy**
+# TENGRI MERIDIAN
+
+> **Beyond one map. Across four seasons.**
+
+**TENGRI MERIDIAN** is an independent youth-led initiative (ages **14–22**) and seasonal cultural-intellectual space bringing together writing, visual arts, and dialogue beyond a single metropolitan hub.
+
+- **Website:** [tengrimeridian.github.io](https://tengrimeridian.github.io)
+- **Contact:** [tengrimeridian@gmail.com](mailto:tengrimeridian@gmail.com)
+- **Primary Language:** English (`EN`)
 
 ---
 
-### 🇬🇧 English
-**Tengri Meridian** is an independent youth-led cultural diplomacy initiative based in Kazakhstan. We build invisible meridians of dialogue between Central Asia and the world through analytical writing, essays, poetry, visual art, and traditional craftsmanship (*qolöner*).
+## Mission & Format
 
-* **Focus Areas:** Cultural Diplomacy, Analytical Writing, Visual & Applied Arts, Youth Research
-* **Official Website:** [tengrimeridian.github.io](https://tengrimeridian.github.io/)
+Our mission is to give school and university students from different regions and countries a direct, equal entry point into intellectual and cultural dialogue.
 
----
+The project runs on **four seasonal editions per year**. Each cycle culminates in:
+- A digital anthology / collection
+- An online exhibition
+- Certificates / diplomas *(with prize pools introduced selectively as partners join)*
 
-### 🇰🇿 Қазақша
-**Tengri Meridian** — Қазақстанда негізі қаланған жастардың тәуелсіз мәдени дипломатия бастамасы. Біз сараптамалық мақалалар, эссе, поэзия, бейнелеу өнері және дәстүрлі қолөнер арқылы Орталық Азия мен әлем елдері арасындағы рухани диалог көпірін қалыптастырамыз.
-
-* **Негізгі бағыттар:** Мәдени дипломатия, сараптамалық жазба, бейнелеу және қолданбалы өнер, жастар зерттеулері
-* **Ресми сайт:** [tengrimeridian.github.io](https://tengrimeridian.github.io/)
+Rather than acting solely as a one-off contest, **TENGRI MERIDIAN** is built as an ongoing space for reflection, cross-regional perspective, and collaboration.
 
 ---
 
-### 🇷🇺 Русский
-**Tengri Meridian** — независимая молодежная инициатива в сфере культурной дипломатии из Казахстана. Мы прокладываем невидимые меридианы диалога между Центральной Азией и миром через аналитические статьи, эссе, поэзию, изобразительное искусство и традиционные ремесла (*қолөнер*).
+## Seasonal Cycle & Thematic Lenses
 
-* **Основные направления:** Культурная дипломатия, аналитическая публицистика, изобразительное и прикладное искусство, молодежные исследования
-* **Официальный сайт:** [tengrimeridian.github.io](https://tengrimeridian.github.io/)
+Each season pairs a distinct mood and thematic lens with dedicated formats:
+
+| Season | Mood | Core Lens | Formats |
+| :--- | :--- | :--- | :--- |
+| **Winter** | Protocol, rigor, focus | Diplomacy & IR *(incl. politics)* | Essays, policy / analytical notes |
+| **Spring** | Renewal, people, institutions | Society, Law & Public Policy | Visual arts *(graphics, illustration, painting)* + focused pieces on society |
+| **Summer** | Movement, resources, borders | Geopolitics, Ecology & Economics | Prose, maps / infographics, essays, national instruments |
+| **Autumn** | Depth, stillness, reflection | Philosophy & Culture | Philosophical essays, reflections, thematic visuals |
+
+---
+
+
+
