@@ -1,6 +1,9 @@
+
 User-agent: *
 Disallow: /p1.html
 Disallow: /p2.html
 Disallow: /p3.html
 Disallow: /p4.html
 Disallow: /archive.html
+
+Sitemap: https://tengrimeridian.github.io/sitemap.xml
