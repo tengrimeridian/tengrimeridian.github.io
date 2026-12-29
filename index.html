@@ -339,6 +339,19 @@
     .foot-links { display: grid; gap: 0.6rem; font-size: 0.95rem; }
     .foot-links a { justify-self: start; min-height: 36px; display: inline-flex; align-items: center; }
     .copyright { margin-top: 3.5rem; padding-top: 1.5rem; border-top: 1px solid var(--hair-light); }
+    .ig-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  font-size: 0.9rem;
+}
+.ig-link svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
 
     /* ---------- Responsive ---------- */
     @media (min-width: 760px) {
@@ -638,7 +651,15 @@
         </div>
         <div class="foot-links">
           <a class="ul" href="mailto:tengrimeridian@gmail.com">tengrimeridian@gmail.com</a>
-          <a class="ul" href="https://tengrimeridian.github.io" rel="noopener">tengrimeridian.github.io</a>
+<a class="ig-link ul" href="https://www.instagram.com/tengri_meridian?knvt=bWpqZTB1NWxsdzg3" target="_blank" rel="noopener" aria-label="Tengri Meridian on Instagram">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <rect x="2.5" y="2.5" width="19" height="19" rx="5"></rect>
+    <circle cx="12" cy="12" r="4.2"></circle>
+    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+  </svg>
+  <span>Instagram</span>
+</a>
+
         </div>
       </div>
       <p class="meta copyright">© 2026 Tengri Meridian. Independent youth-led initiative.</p>
