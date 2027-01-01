@@ -435,7 +435,7 @@
   <header class="site-header" id="top">
     <div class="wrap header-inner">
       <a href="#top" class="brand" aria-label="Tengri Meridian, back to top">
-        <img src="assets/logo.jpg" alt="Tengri Meridian logo" class="brand-logo" width="32" height="32">
+        <img src="assets/logo.png" alt="Tengri Meridian logo" class="brand-logo" width="32" height="32">
         <span class="wordmark">Tengri Meridian</span>
       </a>
 
@@ -734,7 +734,7 @@
       if (lowEnd) doc.classList.add("reduced-motion");
 
       /* ---------- Team application links ---------- */
-      const hasLink = TEAM_APPLICATION_URL && !TEAM_APPLICATION_URL.startsWith("INSERT_LINK");
+      const hasLink = TEAM_APPLICATION_URL && !TEAM_APPLICATION_URL.startsWith("https://forms.gle/WVm53q8V5XHd6nnu8");
       document.querySelectorAll("[data-team-link]").forEach(function (el) {
         if (hasLink) {
           el.setAttribute("href", TEAM_APPLICATION_URL);
